@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI CALCULATOR</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <form id="container">
+        <h1>BMI CALCULATOR</h1>
+        <p>
+            <label>Enter Height in CM : -
+                <input type="text" id="Height" placeholder="Your Height" /></label>
+        </p>
+        <p>
+            <label>Enter Weight in KG : -
+                <input type="text" id="Weight" placeholder="Your Weight" /></label>
+        </p>
+        <button type="submit">Calculate</button>
+        <div id="Result"></div>
+        <div id="Result_details">
+            <h1>Details Range of BMI</h1>
+            <p>Less Than 18.6</p>
+            <p>Between 18.6 & 24.9</p>
+            <p>Greater than 24.9</p>
+        </div>
+    </form>
+    <script src="script.js"></script>
+</body>
+
+</html>
